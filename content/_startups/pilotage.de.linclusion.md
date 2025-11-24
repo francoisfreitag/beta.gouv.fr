@@ -9,7 +9,7 @@ incubator: gip-inclusion
 stats: true
 link: https://pilotage.inclusion.beta.gouv.fr/
 repository: https://github.com/gip-inclusion/pilotage
-contact: contact@inclusion.beta.gouv.fr
+contact: bonjour@inclusion.gouv.fr
 phases:
   - name: construction
     start: 2020-06-01

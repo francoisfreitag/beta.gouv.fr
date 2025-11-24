@@ -2,19 +2,19 @@
 mission: Recenser, mettre en visibilité et faciliter la prescription de services d'insertion, adaptés aux besoins des bénéficiaires
 incubator: gip-inclusion
 repository: https://github.com/gip-inclusion/dora/
-contact: contact@dora.inclusion.beta.gouv.fr
+contact: contact@dora.inclusion.gouv.fr
 accessibility_status: partiellement conforme
 usertypes:
   - association
   - entreprise
   - collectivite-territoriale
-stats_url: https://dora.inclusion.beta.gouv.fr/stats
+stats_url: https://dora.inclusion.gouv.fr/stats
 title: DORA
 sponsors:
   - /organisations/francetravail
   - /organisations/mtei
   - /organisations/mtfp
-link: https://dora.inclusion.beta.gouv.fr
+link: https://dora.inclusion.gouv.fr
 stats: true
 dashlord_url: https://dashlord.incubateur.net/tag/dora/
 phases:
@@ -57,7 +57,7 @@ Ce qui a des conséquences fortes pour :
 
 ## Notre service
 
-Bien plus qu'un annuaire, [Dora](https://dora.inclusion.beta.gouv.fr) est un service public numérique d'aide à la prescription.
+Bien plus qu'un annuaire, [Dora](https://dora.inclusion.gouv.fr) est un service public numérique d'aide à la prescription.
 
 - Offrant la possibilité aux structures d’insertion de référencer simplement et mettre à jour en temps réel leur offre de services. Qui est ensuite diffusée sur toutes les plateformes et sites web partenaires.
 - Permettant ainsi aux professionnels de l'insertion sociale et professionnelle au contact des publics de rechercher et prescrire rapidement les services le plus adaptés aux besoins de leurs bénéficiaires directement depuis l'outil qu'ils utilisent au quotidien
@@ -76,7 +76,7 @@ Lancez-vous dès aujourd'hui dans le déploiement de cette solution de cartograp
 
 ### B. Vous travaillez pour une structure de l'insertion qui propose des services à des personnes en situation d'insertion ?
 
-Référencez votre offre de service sur [Dora](https://dora.inclusion.beta.gouv.fr) !
+Référencez votre offre de service sur [Dora](https://dora.inclusion.gouv.fr) !
 
 Pour quoi faire ?
 
@@ -89,9 +89,9 @@ Pour quoi faire ?
 
 le service Dora est déjà implanté sur votre territoire ?
 
-- rendez-vous sur <https://dora.inclusion.beta.gouv.fr> pour rechercher des services pour lever les freins périphériques des bénéficiaires que vous accompagnez.\
+- rendez-vous sur <https://dora.inclusion.gouv.fr> pour rechercher des services pour lever les freins périphériques des bénéficiaires que vous accompagnez.\
    _Astuce 💡: mettez le lien en favori ⭐ pour gagner du temps en entretien quand un frein périphérique est diagnostiqué._
-- consultez la [page statistique Dora et la carte d'état du déploiement de l'outil](https://dora.inclusion.beta.gouv.fr/stats).
+- consultez la [page statistique Dora et la carte d'état du déploiement de l'outil](https://dora.inclusion.gouv.fr/stats).
 Enfin, pour en savoir plus sur le service Dora :
 
 - 📰 abonnez vous à la [lettre d'information](https://d4c653e7.sibforms.com/serve/MUIEAEkY4naptXBIq5NdRg5UPxP1wmwbGCinne5c1gynY-wfrZ0Dz0QP_NqkXtfyYqhdaq3AO8VFZJ9giRi9ZT0eah7Ut2U0LeKSTVIHQb_5nhvTLUMWXo9ZMeIYCHVlzmjkXGQ66S5ewcYpSADUgV--2RVZ_mrnsRJQoCNwZ8y-sWzfQsEzfKuTA7SLbZ_dWeqaigudym3EaiHT)

@@ -6,9 +6,9 @@ sponsors:
   - /organisations/mtei
 incubator: gip-inclusion
 repository: https://github.com/gip-inclusion/le-marche
-contact: lemarche@inclusion.beta.gouv.fr
-stats_url: https://lemarche.inclusion.beta.gouv.fr/stats/
-link: https://lemarche.inclusion.beta.gouv.fr
+contact: marche@inclusion.gouv.fr
+stats_url: https://lemarche.inclusion.gouv.fr/stats/
+link: https://lemarche.inclusion.gouv.fr
 stats: true
 phases:
   - name: investigation

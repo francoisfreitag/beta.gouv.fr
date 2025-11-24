@@ -10,6 +10,6 @@ missions:
       - dora
       - les-emplois
 domaine: Déploiement
-link: https://dora.inclusion.beta.gouv.fr/
+link: https://dora.inclusion.gouv.fr/
 competences: []
 ---

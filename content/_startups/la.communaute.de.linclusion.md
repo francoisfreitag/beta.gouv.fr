@@ -9,7 +9,7 @@ stats: true
 stats_url: https://communaute.inclusion.beta.gouv.fr/statistiques
 link: https://communaute.inclusion.beta.gouv.fr/
 repository: https://github.com/gip-inclusion/les-emplois
-contact: contact@inclusion.beta.gouv.fr
+contact: communaute@inclusion.gouv.fr
 events:
   - name: committee
     date: 2020-12-21
